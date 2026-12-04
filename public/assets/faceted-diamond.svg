@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 170">
+  <g id="gem" stroke="#98a9b5" stroke-width=".8" stroke-linejoin="round">
+    <path d="M40 20h120l30 50-90 95L10 70Z" fill="#dce4eb"/>
+    <path d="m40 20 30 50H10Z" fill="#f7fafc"/>
+    <path d="m40 20 60 0-30 50Z" fill="#8194a2"/>
+    <path d="m100 20 30 50H70Z" fill="#f2f6f9"/>
+    <path d="m100 20 60 0-30 50Z" fill="#bac9d3"/>
+    <path d="m160 20 30 50h-60Z" fill="#edf4f8"/>
+    <path d="m10 70 60 0 30 95Z" fill="#8196a6"/>
+    <path d="m70 70 30 95 30-95Z" fill="#e9f1f5"/>
+    <path d="m130 70 60 0-90 95Z" fill="#a5b7c5"/>
+    <path d="m10 70 44 31 46 64Z" fill="#e5edf2"/>
+    <path d="m190 70-44 31-46 64Z" fill="#526b7e"/>
+    <path d="m70 70 30 30 30-30Z" fill="#fff"/>
+    <path d="m100 100 0 65 30-95Z" fill="#c6d4df"/>
+  </g>
+</svg>
