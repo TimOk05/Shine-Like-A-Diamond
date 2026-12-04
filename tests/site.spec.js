@@ -19,7 +19,10 @@ for (const width of [390, 768, 1440]) {
       await Promise.all([...document.images].map(image => image.decode()));
     });
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-    expect(await page.evaluate(() => document.fonts.check('16px Manrope') && document.fonts.check('48px Newsreader'))).toBe(true);
+    expect(await page.evaluate(() => {
+      const heading = getComputedStyle(document.querySelector('h1'));
+      return document.fonts.check('16px Manrope') && document.fonts.check(`${heading.fontWeight} ${heading.fontSize} ${heading.fontFamily}`);
+    })).toBe(true);
     await expect(page.locator('h1')).toHaveText('A little sparkle.A little moretime for you.');
     await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex, nofollow');
     await mkdir(screenshots, { recursive: true });
