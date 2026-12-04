@@ -32,6 +32,7 @@ Edit this kitchen photograph to create the BEFORE image for an explicitly labell
 - Font files downloaded from the Google Fonts CSS API / fonts.gstatic.com. Licences from https://github.com/google/fonts/tree/main/ofl/manrope and https://github.com/google/fonts/tree/main/ofl/newsreader.
 - Diamond identity and decorative SVGs are original code-drawn concept artwork. They are not represented as the company's official logo.
 - On 5 December 2026, the concept was restyled around the supplied logo's charcoal, silver and turquoise palette. `public/assets/faceted-diamond.svg` is original polygon artwork inspired by its faceted diamond motif; the favicon uses the same approach. No private screenshot pixels were published.
+- The large animated decorations use `public/assets/diamond-outline.svg`, an original unfilled line drawing. CSS supplies gentle movement, shifting silver/turquoise strokes and a travelling highlight. The small header identity retains the faceted version.
 - Small interface symbols are simple inline SVG line drawings; no icon library runtime is loaded.
 
 No external requests are made on page load. Instagram is a regular outbound link, not an embedded feed.
